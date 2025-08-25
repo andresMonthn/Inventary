@@ -1,0 +1,49 @@
+/* You can add global styles to this file, and also import other style files */
+
+:root {
+  --background-color: #222222;
+  --text-color: #333;
+  --navbar-bg-color: #f8f9fa;
+  --navbar-text-color: #1b1b1b;
+  --card-bg-color: #fff;
+  --card-text-color: #333;
+  --list-group-item-bg-color: #fff;
+  --list-group-item-text-color: #333;
+  --container: #272727;
+}
+
+html, body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+
+.container{
+  background-color: var(--container);
+}
+
+.navbar {
+  background-color: var(--navbar-bg-color) !important;
+}
+
+.navbar a {
+  color: var(--navbar-text-color) !important;
+}
+
+.card {
+  background-color: var(--card-bg-color);
+  color: var(--card-text-color);
+}
+
+.card-title {
+  color: var(--card-text-color);
+}
+
+.card-text {
+  color: var(--card-text-color);
+}
+
+.list-group-item {
+  background-color: var(--list-group-item-bg-color);
+  color: var(--list-group-item-text-color);
+}

@@ -1,0 +1,7 @@
+com\atomlogic\atomlogic_inventary\config\CorsConfig$1.class
+com\atomlogic\atomlogic_inventary\service\ProductoService.class
+com\atomlogic\atomlogic_inventary\model\Producto.class
+com\atomlogic\atomlogic_inventary\repository\ProductoRepository.class
+com\atomlogic\atomlogic_inventary\config\CorsConfig.class
+com\atomlogic\atomlogic_inventary\AtomlogicInventaryApplication.class
+com\atomlogic\atomlogic_inventary\controller\ProductoController.class

@@ -1,0 +1,43 @@
+<div class="container" style="background-color: var(--background-color); color: var(--text-color);">
+  <h2 style="color: var(--text-color);">Registrar Artículo</h2>
+
+  <form [formGroup]="formulario" (ngSubmit)="onSubmit()" class="row g-3">
+
+       <div class="col-md-3">
+      <label for="codigo" class="form-label" style="color: var(--text-color);">Código</label>
+      <input type="text" id="codigo" formControlName="codigo" class="form-control" readonly />
+    </div>
+    <div class="col-md-6">
+      <label for="articulo" class="form-label" style="color: var(--text-color);">Artículo</label>
+      <input type="text" id="articulo" formControlName="articulo" class="form-control" placeholder="Nombre del artículo" />
+    </div>
+
+    <div class="col-md-3">
+      <label for="cantidad" class="form-label" style="color: var(--text-color);">Cantidad</label>
+      <input type="number" id="cantidad" formControlName="cantidad" class="form-control" min="1" />
+    </div>
+
+ 
+
+    <div class="col-md-4">
+      <label for="precioUnitario" class="form-label" style="color: var(--text-color);">Precio Unitario</label>
+      <input type="number" step="0.01" id="precioUnitario" formControlName="precioUnitario" class="form-control" />
+    </div>
+
+    <div class="col-md-4">
+      <label for="categoria" class="form-label" style="color: var(--text-color);">Categoría</label>
+      <select id="categoria" formControlName="categoria" class="form-select">
+        <option value="" disabled selected>Seleccione una categoría</option>
+        <option value="laptops">Laptops</option>
+        <option value="accesorios">Accesorios</option>
+        <option value="muebles">Muebles</option>
+        <option value="audio">Audio</option>
+        <option value="monitores">Monitores</option>
+      </select>
+    </div>
+
+    <div class="col-10">
+      <button type="submit" class="btn btn-primary">Guardar</button>
+    </div>
+  </form>
+</div>

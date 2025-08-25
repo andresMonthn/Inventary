@@ -1,0 +1,28 @@
+<div class="container mt-4">
+  <div class="row mb-3">
+    <div class="col-12">
+      <div class="btn-group" role="group" aria-label="Categorías">
+        <button type="button" class="btn btn-outline-primary" *ngFor="let categoria of categorias" (click)="filtrarPorCategoria(categoria)" [class.active]="categoriaSeleccionada === categoria">
+          {{ categoria | titlecase }}
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="row">
+  <div class="col-md-4 mb-4" *ngFor="let p of productos">
+    <div class="card h-100 shadow-sm" style="background-color: var(--card-bg-color); color: var(--card-text-color);">
+      <img [src]="p.imagen" class="card-img-top" alt="{{ p.nombre }}">
+      <div class="card-body" style="background-color: var(--card-bg-color); color: var(--card-text-color);">
+        <h5 class="card-title" style="color: var(--card-text-color);">{{ p.nombre }}</h5>
+        <p class="card-text" style="color: var(--card-text-color);">
+          <strong>Existencia:</strong> {{ p.cantidad }} <br>
+          <strong>Código:</strong> {{ p.codigo }} <br>
+          <strong>Precio:</strong> ${{ p.precio | number:'1.2-2' }}
+        </p>
+      </div>
+      <div class="card-footer text-center">
+        <button class="btn btn-primary">Ver Inventario</button>
+      </div>
+    </div>
+  </div>
+</div>

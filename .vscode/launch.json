@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-AtomlogicInventaryApplication<atomlogic_inventary>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.atomlogic.atomlogic_inventary.AtomlogicInventaryApplication",
+            "projectName": "atomlogic_inventary",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
